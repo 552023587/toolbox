@@ -36,4 +36,4 @@ cargo build --release
 
 ## 许可证
 
-暂未添加许可证文件。
+MIT 许可证，详见 [LICENSE](LICENSE)。

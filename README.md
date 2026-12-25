@@ -36,4 +36,4 @@ Running `toolbox --shot` captures one full-screen image and prints the save resu
 
 ## License
 
-No license file yet.
+MIT License. See [LICENSE](LICENSE).
